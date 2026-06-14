@@ -1,0 +1,6 @@
+{
+  "name": "ark.chat",
+  "description": "An Omegle-like applet that instantly connects two strangers in an anonymous chat room.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
